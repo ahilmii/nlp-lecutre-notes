@@ -1,0 +1,26 @@
+# Spyder IDE ayarları
+.spyproject/
+.ipynb_checkpoints/
+
+# Python derleme dosyaları
+__pycache__/
+*.py[cod]
+
+# Büyük Veri Setleri (NLP projeleri için önemli)
+*.csv
+*.json
+*.txt
+*.zip
+data/
+datasets/
+
+# Eğitilmiş Modeller ve Ağırlıklar
+*.pkl
+*.h5
+*.joblib
+*.bin
+models/
+
+# İşletim Sistemi dosyaları
+.DS_Store
+Thumbs.db
